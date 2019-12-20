@@ -1,1 +1,0 @@
-Willkommen auf unserem F&A, zu Englisch Q&A
